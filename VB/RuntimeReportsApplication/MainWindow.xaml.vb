@@ -50,7 +50,7 @@ Namespace RuntimeReportsApplication
 #Region "#BindToData"
         Private Sub BindToData(ByVal report As XtraReport)
             ' Create a data source.
-            Dim connectionParameters As New Access97ConnectionParameters("../../nwind.mdb", "", "")
+            Dim connectionParameters As New SQLiteConnectionParameters("Data\nwind.db", "")
             Dim ds As New DevExpress.DataAccess.Sql.SqlDataSource(connectionParameters)
 
             ' Create an SQL query to access the master table.
