@@ -43,7 +43,7 @@ namespace RuntimeReportsApplication {
         #region #BindToData
         private void BindToData(XtraReport report) {
             // Create a data source.
-            Access97ConnectionParameters connectionParameters = new Access97ConnectionParameters("../../nwind.mdb", "", "");
+            SQLiteConnectionParameters connectionParameters = new SQLiteConnectionParameters(@"Data\nwind.db", "");
             DevExpress.DataAccess.Sql.SqlDataSource ds = new DevExpress.DataAccess.Sql.SqlDataSource(connectionParameters);
 
             // Create an SQL query to access the master table.
